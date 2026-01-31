@@ -185,11 +185,9 @@ const Hero: React.FC = () => {
                     range: [0, 100],
                   },
                   showlegend: false,
-                  responsive: true,
                 }}
                 config={{
                   displayModeBar: false,
-                  responsive: true,
                 }}
                 style={{ width: '100%', height: '300px' }}
                 useResizeHandler={true}
@@ -222,11 +220,9 @@ const Hero: React.FC = () => {
                     range: [0, 100],
                   },
                   showlegend: false,
-                  responsive: true,
                 }}
                 config={{
                   displayModeBar: false,
-                  responsive: true,
                 }}
                 style={{ width: '100%', height: '300px' }}
                 useResizeHandler={true}
