@@ -10,16 +10,17 @@
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0"
   },
   "dependencies": {
+    "framer-motion": "^10.16.0",
+    "plotly.js-dist-min": "^2.26.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "plotly.js-dist-min": "^2.26.0",
-    "react-plotly.js": "^2.0.0",
-    "framer-motion": "^10.16.0"
+    "react-plotly.js": "^2.0.0"
   },
   "devDependencies": {
+    "@types/plotly.js": "^2.12.29",
     "@types/react": "^18.2.43",
     "@types/react-dom": "^18.2.17",
-    "@types/plotly.js": "^2.12.29",
+    "@types/react-plotly.js": "^2.6.4",
     "@typescript-eslint/eslint-plugin": "^6.14.0",
     "@typescript-eslint/parser": "^6.14.0",
     "@vitejs/plugin-react": "^4.2.1",
